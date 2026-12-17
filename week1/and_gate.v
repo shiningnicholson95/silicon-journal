@@ -1,0 +1,9 @@
+// my first hardware module - 2 input AND Gate
+
+module and_gate (
+    input a,
+    input b,
+     output y
+);
+    assign y = a&b;
+    endmodule
